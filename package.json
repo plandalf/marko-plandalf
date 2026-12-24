@@ -1,0 +1,26 @@
+{
+ "name": "marko-plandalf",
+ "version": "1.0.0",
+ "type": "module",
+ "author": "Plandalf",
+ "license": "MIT",
+ "description": "Plandalf Buy buttons, inline Checkouts and Deadline timers for Marko 6",
+ "repository": "https://github.com/plandalf/marko-plandalf",
+ "main": "./src/index.js",
+ "types": "./src/index.d.ts",
+ "files": [
+  "src",
+  "logo.png",
+  "marko.json"
+ ],
+ "scripts": {
+  "test": "node --test test.js"
+ },
+ "peerDependencies": {
+  "marko": "^6.0.0"
+ },
+ "keywords": [
+  "marko",
+  "marko-taglib"
+ ]
+}

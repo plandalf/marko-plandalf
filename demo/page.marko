@@ -1,0 +1,10 @@
+<const/{page,shop}=$global.data>
+<main>
+ <h1>${page.title}</h1>
+ <p>Photography course · $249</p>
+ <if=page.comment><p>${page.comment}</p></if>
+ <if=page.buy><plandalf-buy shop=shop ...page.buy/></if>
+ <if=page.inline><plandalf-inline shop=shop ...page.inline/></if>
+ <if=page.timer><plandalf-timer shop=shop ...page.timer/></if>
+ <plandalf-script shop=shop/>
+</main>

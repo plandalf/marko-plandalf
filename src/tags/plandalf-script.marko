@@ -1,0 +1,4 @@
+import {script} from "../tags.js"
+import type {Shop} from "../index.js"
+export interface Input { shop?:Shop; nonce?:string }
+-- $!{script($global,input)}

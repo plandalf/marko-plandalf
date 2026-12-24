@@ -1,0 +1,7 @@
+import {element,ensure} from "../tags.js"
+import type {Shop} from "../index.js"
+export interface Input { shop?:Shop; nonce?:string; timer:string; frame?:string }
+-- $!{element($global,"timer",input)}
+<script>
+  ensure(input.shop,input.nonce)
+</script>
